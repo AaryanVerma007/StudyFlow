@@ -1,0 +1,456 @@
+/* Account and assistant surfaces use the same theme tokens as the dashboard. */
+.guest > :is(#main, #side, #shade, .skip, #toast),
+#access[hidden] {
+  display: none;
+}
+.auth-screen {
+  display: grid;
+  min-height: 100dvh;
+  place-items: center;
+  padding: clamp(16px, 5vw, 75px);
+  background: radial-gradient(ellipse at 15% 10%, var(--pale), transparent 70%), var(--bg);
+}
+.auth-shell {
+  display: grid;
+  grid-template-columns: 1fr 1.08fr;
+  width: min(100%, 1000px);
+  min-height: 620px;
+  background: var(--surface, #fff);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 24px 70px #21155012;
+}
+.auth-art {
+  background:
+    radial-gradient(ellipse at bottom right, #7465ed, transparent 72%),
+    linear-gradient(155deg, #211954, #4c35b7);
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  justify-content: space-between;
+  padding: 44px 44px 12px;
+  color: #fff;
+}
+.auth-art .brand {
+  color: white;
+  font-size: 22px;
+  pointer-events: none;
+}
+.auth-art .brand img {
+  filter: brightness(0) invert(1);
+}
+.auth-message h1 {
+  font: 800 clamp(30px, 3.1vw, 44px) / 1.2 var(--title);
+  letter-spacing: -1.4px;
+}
+.auth-message p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #e0dcff;
+  max-width: 320px;
+  margin-top: 18px;
+}
+.auth-drawing {
+  width: 110%;
+  margin-left: -5%;
+  align-self: end;
+}
+.auth-brand {
+  display: none;
+}
+#account-box {
+  padding: 46px clamp(24px, 5vw, 70px);
+  align-self: center;
+  min-width: 0;
+}
+#account-box h2 {
+  font: 800 29px/1.25 var(--title);
+  letter-spacing: -0.9px;
+}
+#account-box p {
+  margin: 9px 0 26px;
+  line-height: 1.6;
+  color: var(--sub);
+}
+#account-box form {
+  gap: 18px;
+}
+#account-box input:not([type='checkbox']) {
+  height: 46px;
+}
+#account-box .primary {
+  min-height: 46px;
+}
+#account-box .continue {
+  width: 100%;
+  margin-top: 16px;
+}
+#account-box .link,
+.link-existing summary {
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--purple);
+  cursor: pointer;
+}
+#account-box .link-existing p {
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+.reveal {
+  position: relative;
+}
+.reveal input {
+  padding-right: 55px !important;
+}
+.reveal button {
+  position: absolute;
+  right: 5px;
+  top: 4px;
+  padding: 8px;
+  color: var(--sub);
+  font-size: 12px;
+}
+.auth-change .link {
+  width: auto;
+  display: inline-flex;
+}
+.auth-change {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35em;
+  font-size: 13px;
+  text-align: center;
+  margin-top: 26px;
+  color: var(--sub);
+}
+.backup,
+.context-preview {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  padding: 16px;
+  background: var(--pale);
+  color: var(--ink);
+  border-radius: 12px;
+  user-select: all;
+}
+.context-preview {
+  max-height: 52dvh;
+  overflow: auto;
+  user-select: text;
+}
+.account-menu .btn {
+  justify-content: flex-start;
+}
+#preferences textarea {
+  font: inherit;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  background: var(--bg);
+  padding: 12px;
+  resize: vertical;
+}
+#preferences .actions,
+.plan-editor .actions {
+  flex-wrap: wrap;
+}
+#privacy-form p {
+  line-height: 1.6;
+}
+#access {
+  max-height: 220px;
+  overflow: auto;
+}
+.variety {
+  display: grid;
+  gap: 12px;
+}
+.variety summary,
+.source-proof summary,
+.reason summary {
+  cursor: pointer;
+  color: var(--purple);
+  font-weight: 650;
+  font-size: 13px;
+}
+.type-options {
+  background: var(--bg);
+  border-radius: 10px;
+  padding: 13px 15px;
+}
+.type-options .selection-bar {
+  margin-top: 12px;
+}
+.type-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 12px 0 6px;
+}
+.prof-prompts button:first-child {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+.prof-prompts button:first-child .icon {
+  color: inherit;
+}
+.prof-welcome {
+  min-height: fit-content;
+  padding-block: 16px;
+}
+.prof-welcome p {
+  margin-bottom: 12px;
+}
+.prof-welcome .prof-prompts {
+  gap: 8px;
+}
+.prof-welcome .prof-prompts button {
+  padding: 12px;
+  font-weight: 600;
+}
+.tutor-message > div {
+  min-width: 0;
+  max-width: 100%;
+}
+.prof-copy .table-wrap,
+.prof-copy pre {
+  overflow: auto;
+  max-width: 100%;
+  background: var(--surface, #fff);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  white-space: normal;
+}
+.prof-copy table {
+  border-collapse: collapse;
+  min-width: 100%;
+  font-size: 13px;
+}
+.prof-copy td,
+.prof-copy th {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.prof-copy th {
+  background: var(--pale);
+  color: var(--purple);
+}
+.prof-copy pre {
+  white-space: pre;
+  padding: 15px;
+  line-height: 1.5;
+  font-size: 13px;
+}
+.prof-copy code {
+  background: var(--pale);
+  border-radius: 5px;
+  padding: 2px 4px;
+}
+.prof-copy pre code {
+  background: transparent;
+  padding: 0;
+}
+.source-proof,
+.proposal,
+.insights {
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  background: var(--surface, #fff);
+  border-radius: 14px;
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+}
+.source-proof summary {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.source-proof summary::after {
+  content: '+';
+  margin-left: auto;
+}
+.source-proof[open] summary::after {
+  content: '−';
+}
+.source-proof p,
+.reason p,
+.proposal p {
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--sub);
+  margin: 8px 0;
+}
+.reason {
+  margin-top: 12px;
+}
+.response-rating {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+.response-rating button {
+  border-radius: 7px;
+  padding: 5px 8px;
+  font-size: 12px;
+  color: var(--sub);
+}
+.response-rating button[aria-pressed='true'],
+.response-rating button:hover {
+  background: var(--pale);
+  color: var(--purple);
+}
+.proposal {
+  display: grid;
+  gap: 10px;
+  max-width: 100%;
+  border-top: 3px solid var(--primary);
+}
+.proposal .row-head {
+  flex-wrap: wrap;
+}
+.proposal-rows {
+  max-height: 250px;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.proposal-rows > div,
+.insights > div {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+.proposal small,
+.insights small {
+  font-size: 12px;
+  color: var(--sub);
+}
+.insights {
+  background: var(--bg);
+  margin-bottom: 12px;
+}
+.insights .btn {
+  margin-top: 14px;
+  white-space: normal;
+}
+.plan-editor fieldset {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px;
+}
+.plan-editor legend {
+  padding-inline: 6px;
+}
+.edit-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1.2fr 0.8fr;
+  gap: 12px;
+}
+.plan-editor .form-foot {
+  position: sticky;
+  bottom: -24px;
+  background: var(--surface, #fff);
+  padding: 12px 0;
+}
+.plan-editor .btn {
+  white-space: normal;
+}
+.confidence {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  gap: 10px;
+}
+.confidence select {
+  max-width: 155px;
+}
+@media (max-width: 760px) {
+  .auth-shell {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 465px;
+    min-height: 0;
+    border-radius: 21px;
+  }
+  .auth-art {
+    display: none;
+  }
+  .auth-brand {
+    display: flex;
+    margin-bottom: 30px;
+    pointer-events: none;
+  }
+  #account-box {
+    padding: 30px 23px;
+  }
+  #account-box h2 {
+    font-size: 25px;
+  }
+  #account-box .row-head {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .edit-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .edit-grid label:first-child {
+    grid-column: span 2;
+  }
+  .plan-editor .form-foot {
+    bottom: -19px;
+  }
+  .prof-top .chat-actions .btn {
+    font-size: 11px;
+    padding: 7px;
+  }
+  .prof-top .chat-actions .icon-btn {
+    width: 28px;
+  }
+  .prof-top .prof-state {
+    font-size: 10px;
+  }
+  .prof-welcome .prof-prompts button {
+    font-size: 12px;
+    padding: 10px;
+  }
+  .tutor-message > div {
+    width: 100%;
+  }
+  .tutor-message > img {
+    display: none;
+  }
+  .proposal .actions {
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .proposal .btn {
+    white-space: normal;
+  }
+  .type-list {
+    grid-template-columns: 1fr;
+  }
+  .proposal,
+  .source-proof {
+    padding: 12px;
+  }
+  .confidence {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .confidence select {
+    max-width: none;
+  }
+  .account-menu .btn {
+    white-space: normal;
+  }
+}

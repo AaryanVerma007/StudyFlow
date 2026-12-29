@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>StudyFlow</title>
+    <script src="/static/theme.js"></script>
+    <link rel="icon" href="/static/logo.svg" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <link rel="stylesheet" href="/static/professor.css" />
+    <link rel="stylesheet" href="/static/dark.css" />
+    <link rel="stylesheet" href="/static/learning.css" />
+    <script type="module" src="/static/js/app.js"></script>
+    <link rel="stylesheet" href="/static/workspace.css" />
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <div id="shade" hidden data-action="close-nav"></div>
+    <aside id="side" aria-label="Sidebar"></aside>
+    <div id="main">
+      <header id="top"></header>
+      <main id="content" tabindex="-1">
+        <div class="loading" role="status">Loading StudyFlow…</div>
+      </main>
+    </div>
+    <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+    <div id="toast" role="status" hidden></div>
+    <noscript>Turn on JavaScript to use StudyFlow.</noscript>
+  </body>
+</html>

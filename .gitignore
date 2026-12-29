@@ -1,0 +1,12 @@
+.venv/
+.env
+local-ai/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+*.log.*
+StudyFlow_Project_Presentation.pptx
+.vscode/
+.idea/
+.DS_Store
